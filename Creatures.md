@@ -3,6 +3,7 @@
 **Biome:** Beach  
 **Variants:** Red, Orange, Yellow  
 **Drops:** Crab, Claw  
+**Additional Information:** Damages entities that collide with it. 
 
 ## Lobster
 ![afbeelding](https://user-images.githubusercontent.com/76401410/170391586-5b84564b-7b53-4c6d-a202-9a5ff5778004.png)  
